@@ -1,0 +1,92 @@
+[
+  {
+    "name": "scholars4dev",
+    "url": "https://www.scholars4dev.com/",
+    "success": true,
+    "content_length": 21821,
+    "links_found": 100,
+    "has_structured_data": true,
+    "sample_texts": "# International Scholarships for Developing Countries | Scholarships for Development\nInternational Undergraduate Scholarships, Master Scholarships, PhD Scholarships for International Students 2026-2027\n  * [Home](http://www.scholars4dev.com)\n  * [About](https://www.scholars4dev.com/about/)\n  * [Lists](https://www.scholars4dev.com/category/scholarships-list/)\n  * [Tips](http://www.scholars4dev.com/category/scholarships-list/scholarship-tips-scholarships-list/)\n  * [Sitemap](https://www.scholars4d",
+    "error": null,
+    "fields_available": {
+      "deadline": true,
+      "funding": true,
+      "level": true,
+      "country": true,
+      "eligibility": true,
+      "application_url": true
+    }
+  },
+  {
+    "name": "opportunitydesk",
+    "url": "https://opportunitydesk.org/",
+    "success": true,
+    "content_length": 29729,
+    "links_found": 100,
+    "has_structured_data": false,
+    "sample_texts": "[ Close Menu ](https://opportunitydesk.org/)\n  * [Home](https://opportunitydesk.org)\n  * [Conferences](https://opportunitydesk.org/category/training-and-conference/)\n    * [Training](https://opportunitydesk.org/category/training-and-conference/training/)\n  * [Scholarships](https://opportunitydesk.org/category/fellowships-and-scholarships/)\n    * [Undergraduate](https://opportunitydesk.org/category/fellowships-and-scholarships/undergraduate/)\n    * [Short Courses](https://opportunitydesk.org/cate",
+    "error": null,
+    "fields_available": {
+      "deadline": true,
+      "funding": true,
+      "level": true,
+      "country": true,
+      "eligibility": false,
+      "application_url": true
+    }
+  },
+  {
+    "name": "daad",
+    "url": "https://www.daad.de/en/study-research-in-germany/scholarships/",
+    "success": true,
+    "content_length": 4818,
+    "links_found": 24,
+    "has_structured_data": false,
+    "sample_texts": "[Jump to content](https://www.daad.de/en/study-research-in-germany/scholarships/#content)\n# Cookie Consent\nTo improve the website, the DAAD and third parties set cookies and process usage data. In doing so, the DAAD and third parties transfer usage data to third countries in which there is no level of data protection comparable to that under EU law. By clicking the \"Accept all\" button, you consent to this processing. You can also find selection options and explanations of these cookies and proce",
+    "error": null,
+    "fields_available": {
+      "deadline": false,
+      "funding": true,
+      "level": false,
+      "country": true,
+      "eligibility": false,
+      "application_url": false
+    }
+  },
+  {
+    "name": "chevening",
+    "url": "https://www.chevening.org/scholarships/",
+    "success": true,
+    "content_length": 12550,
+    "links_found": 44,
+    "has_structured_data": false,
+    "sample_texts": "[Skip to content](https://www.chevening.org/scholarships/#main)\n[ ![Chevening logo \\(back to homepage\\)](https://www.chevening.org/wp-content/themes/chevening/assets/images/logo.png) ](https://www.chevening.org/)\n  * [Resource Hub](https://www.chevening.org/resource-hub/)\n    * [Application guidance](https://www.chevening.org/resource-hub/guidance/)\n    * [Scholar support](https://www.chevening.org/resource-hub/scholar-support/)\n    * [Alumni resources](https://www.chevening.org/resource-hub/alu",
+    "error": null,
+    "fields_available": {
+      "deadline": false,
+      "funding": true,
+      "level": true,
+      "country": true,
+      "eligibility": true,
+      "application_url": true
+    }
+  },
+  {
+    "name": "studyportals",
+    "url": "https://www.studyportals.com/scholarships/",
+    "success": true,
+    "content_length": 5751,
+    "links_found": 12,
+    "has_structured_data": false,
+    "sample_texts": "****2 steps to easily connect your institution to relevant scholarship opportunities****  \n\n[![](https://d9hhrg4mnvzow.cloudfront.net/studyportals.com/scholarships/3h7cmy-wifi_101h01e000000000000028.png)](https://www.studyportals.com/scholarships/clkn/https/www.studyportals.com/intelligence)\n[![](https://d9hhrg4mnvzow.cloudfront.net/studyportals.com/scholarships/wwtevz-linkedin_101h01f000000000000028.png)](https://www.studyportals.com/scholarships/clkn/https/www.linkedin.com/company/studyportals",
+    "error": null,
+    "fields_available": {
+      "deadline": false,
+      "funding": true,
+      "level": true,
+      "country": false,
+      "eligibility": false,
+      "application_url": true
+    }
+  }
+]

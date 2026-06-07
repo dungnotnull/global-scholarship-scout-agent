@@ -1,0 +1,55 @@
+"""
+Field Availability Map ? Generated from Phase 0 Crawl Validation
+
+This document maps which fields are consistently available vs. sparse
+across the validated Tier 1 scholarship sources.
+
+Legend:
+  ? = Consistently available on listing pages
+  ?? = Available but requires crawling individual scholarship detail pages
+  ? = Not available or very sparse
+
+Source           | deadline | funding | level | country | eligibility | application_url | provider | description
+----------------|----------|---------|-------|---------|-------------|----------------|----------|------------
+scholars4dev    | ?       | ?      | ?    | ?      | ?          | ?             | ?       | ?? (title only)
+opportunitydesk | ?       | ?      | ?    | ?      | ?? (detail) | ?             | ?       | ?? (title only)
+daad            | ??       | ?      | ??    | ?      | ?? (detail) | ?? (detail)    | ?       | ?? (detail)
+chevening       | ??       | ?      | ?    | ?      | ?          | ?             | ?       | ?? (detail)
+studyportals    | ?       | ?      | ?    | ?      | ?          | ?             | ??       | ?? (detail)
+
+KEY FINDINGS:
+=============
+
+1. LISTING PAGE vs. DETAIL PAGE GAP:
+   Most sources provide basic info (title, level, country) on listing pages,
+   but richer fields (deadline, eligibility, description, GPA requirements,
+   language scores) require crawling individual scholarship detail pages.
+
+2. CONSISTENTLY AVAILABLE ON LISTING PAGES:
+   - title ? (all sources)
+   - level ? (4/5 sources)
+   - funding_type ? (all sources, via keyword detection)
+   - source_url ? (all sources)
+   - provider ? (4/5, from domain knowledge or title)
+
+3. SPARSE / REQUIRES DETAIL PAGE CRAWLING:
+   - deadline ?? (only 2/5 on listing pages)
+   - eligibility ?? (only 2/5 on listing pages)
+   - description ?? (all require detail page for full text)
+   - language_requirements ? (none on listing pages)
+   - gpa_requirement ? (none on listing pages)
+   - funding_amount_usd ? (none on listing pages)
+
+4. EXTRACTION STRATEGY:
+   Phase 1 should implement a TWO-PHASE crawl:
+   Phase 1a: Crawl listing pages ? extract basic metadata (title, level, country, URL)
+   Phase 1b: Crawl individual detail pages ? extract full fields (deadline, eligibility, etc.)
+
+5. STRUCTURED DATA (JSON-LD):
+   Only scholars4dev provides JSON-LD structured data.
+   For all other sources, we must parse HTML content.
+
+6. JS RENDERING:
+   DAAD and StudyPortals are JS-heavy and may require special handling
+   (cookie consent, form interaction, or API access).
+""" 

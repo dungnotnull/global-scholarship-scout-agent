@@ -1,0 +1,134 @@
+[
+  {
+    "name": "scholars4dev",
+    "display_name": "Scholarships for Development",
+    "url": "https://www.scholars4dev.com/",
+    "tier": 1,
+    "crawl_frequency": "weekly",
+    "extractor_class": "Scholars4DevExtractor",
+    "enabled": true,
+    "notes": "Well-structured HTML, JSON-LD available, all fields present. Best source for initial extraction.",
+    "last_crawled_at": "2026-06-07T12:00:00"
+  },
+  {
+    "name": "opportunitydesk",
+    "display_name": "Opportunity Desk",
+    "url": "https://opportunitydesk.org/",
+    "tier": 1,
+    "crawl_frequency": "daily",
+    "extractor_class": "OpportunityDeskExtractor",
+    "enabled": true,
+    "notes": "Good listing page structure, eligibility info sparse on listing pages. Need to crawl individual posts for full data.",
+    "last_crawled_at": null
+  },
+  {
+    "name": "daad",
+    "display_name": "DAAD Scholarship Database",
+    "url": "https://www.daad.de/en/study-research-in-germany/scholarships/",
+    "tier": 1,
+    "crawl_frequency": "weekly",
+    "extractor_class": "DAADExtractor",
+    "enabled": true,
+    "notes": "JS-heavy page, cookie consent wall. Individual scholarship pages have rich data but listing page is sparse. May need DAAD search API or form interaction.",
+    "last_crawled_at": null
+  },
+  {
+    "name": "chevening",
+    "display_name": "Chevening Scholarships",
+    "url": "https://www.chevening.org/scholarships/",
+    "tier": 1,
+    "crawl_frequency": "monthly",
+    "extractor_class": "CheveningExtractor",
+    "enabled": true,
+    "notes": "UK Foreign Office scholarships. Has eligibility and application info. Level and country info available. Deadline info may be on individual pages.",
+    "last_crawled_at": null
+  },
+  {
+    "name": "studyportals",
+    "display_name": "StudyPortals Scholarships",
+    "url": "https://www.studyportals.com/scholarships/",
+    "tier": 1,
+    "crawl_frequency": "weekly",
+    "extractor_class": "StudyPortalsExtractor",
+    "enabled": true,
+    "notes": "JS-rendered landing page, low content on initial page. Individual scholarship detail pages likely have richer data. May need API access or deeper crawling.",
+    "last_crawled_at": null
+  },
+  {
+    "name": "fulbright",
+    "display_name": "Fulbright Program",
+    "url": "https://fulbrightprogram.org",
+    "tier": 1,
+    "crawl_frequency": "monthly",
+    "extractor_class": "FulbrightExtractor",
+    "enabled": false,
+    "notes": "Not yet validated. US-focused, country-specific programs.",
+    "last_crawled_at": null
+  },
+  {
+    "name": "mext",
+    "display_name": "MEXT Scholarships (Japan)",
+    "url": "https://www.studyinjapan.go.jp",
+    "tier": 1,
+    "crawl_frequency": "monthly",
+    "extractor_class": "MEXTExtractor",
+    "enabled": false,
+    "notes": "Not yet validated. Japanese government scholarships.",
+    "last_crawled_at": null
+  },
+  {
+    "name": "csc",
+    "display_name": "CSC Scholarships (China)",
+    "url": "https://www.campuschina.org",
+    "tier": 1,
+    "crawl_frequency": "monthly",
+    "extractor_class": "CSCExtractor",
+    "enabled": false,
+    "notes": "Not yet validated. Chinese government scholarships.",
+    "last_crawled_at": null
+  },
+  {
+    "name": "erasmus",
+    "display_name": "Erasmus+ Scholarships",
+    "url": "https://erasmus-plus.ec.europa.eu",
+    "tier": 1,
+    "crawl_frequency": "monthly",
+    "extractor_class": "ErasmusExtractor",
+    "enabled": false,
+    "notes": "Not yet validated. European Commission scholarships.",
+    "last_crawled_at": null
+  },
+  {
+    "name": "commonwealth",
+    "display_name": "Commonwealth Scholarships",
+    "url": "https://cscuk.fcdo.gov.uk",
+    "tier": 1,
+    "crawl_frequency": "monthly",
+    "extractor_class": "CommonwealthExtractor",
+    "enabled": false,
+    "notes": "Not yet validated. UK FCDO scholarships for Commonwealth nations.",
+    "last_crawled_at": null
+  },
+  {
+    "name": "adb",
+    "display_name": "ADB Scholarship Program",
+    "url": "https://www.adb.org/work-with-us/careers/adb-scholarship-program",
+    "tier": 1,
+    "crawl_frequency": "monthly",
+    "extractor_class": "ADBExtractor",
+    "enabled": false,
+    "notes": "Not yet validated. Asian Development Bank scholarships.",
+    "last_crawled_at": null
+  },
+  {
+    "name": "aauw",
+    "display_name": "AAUW Fellowships and Grants",
+    "url": "https://www.aauw.org/resources/programs/fellowships-grants",
+    "tier": 1,
+    "crawl_frequency": "monthly",
+    "extractor_class": "AAUWExtractor",
+    "enabled": false,
+    "notes": "Not yet validated. Women in STEM focus.",
+    "last_crawled_at": null
+  }
+]

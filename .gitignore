@@ -1,0 +1,49 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.class
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+
+# Data
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/chroma_db/
+data/raw/
+data/cache/
+data/app.log
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Playwright
+.playwright/
+
+# ChromaDB
+data/chroma_db/
